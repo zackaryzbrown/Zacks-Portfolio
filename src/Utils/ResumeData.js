@@ -34,7 +34,7 @@ export const resumeData = {
       projects: [
         {
           title: "A Child's Perspective",
-          href: "https://achildsperspective.com/",
+          href: "https://a-childs-perspective.com/",
           ariaLabel: "Visit the A Child's Perspective website",
           ctaLabel: "View case study ->",
           date: "May 2026 - Present",
@@ -62,9 +62,9 @@ export const resumeData = {
         },
         {
           title: "MHKTraining",
-          href: "https://mhktraining.com",
-          ariaLabel: "Visit the MHKTraining (Mile High Karate) website",
-          ctaLabel: "View case study ->",
+          href: "https://zbweb.solutions/work/mhk-training",
+          ariaLabel: "Read the MHKTraining public case study",
+          ctaLabel: "View public case study ->",
           date: "August 2025 - October 2025",
           type: "Client training platform",
           location: "Freelance",
@@ -76,9 +76,9 @@ export const resumeData = {
         },
         {
           title: "My Personal Accountant",
-          href: "https://github.com/zackaryzbrown/PersonalFinance",
+          href: "https://github.com/zackaryzbrown/PersoanlAccountant",
           ariaLabel: "View source code for My Personal Accountant",
-          ctaLabel: "View case study ->",
+          ctaLabel: "View source code ->",
           date: "June 2025 - February 2026",
           type: "Personal product build",
           location: "Personal project",

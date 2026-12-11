@@ -225,6 +225,22 @@ const ProjectDetails = () => {
                   </span>
                 </SecondaryBtn>
               )}
+
+              {item.caseStudyLink && (
+                <SecondaryBtn
+                  as="a"
+                  href={item.caseStudyLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Read the public case study for ${item.title}`}
+                  className="w-fit"
+                >
+                  <span>Public case study</span>
+                  <span>
+                    <FaLink />
+                  </span>
+                </SecondaryBtn>
+              )}
             </div>
           </div>
 
@@ -379,7 +395,7 @@ const ProjectDetails = () => {
               </section>
             )}
 
-            {(item.liveLink || item.codeLink) && (
+            {(item.liveLink || item.codeLink || item.caseStudyLink) && (
               <section className="project-detail-panel">
                 <div className="project-detail-panel__header">
                   <p className="project-detail-panel__kicker">Links</p>
@@ -415,6 +431,22 @@ const ProjectDetails = () => {
                       <span>View source</span>
                       <span>
                         <FaCode />
+                      </span>
+                    </SecondaryBtn>
+                  )}
+
+                  {item.caseStudyLink && (
+                    <SecondaryBtn
+                      as="a"
+                      href={item.caseStudyLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Read the public case study for ${item.title}`}
+                      className="w-fit"
+                    >
+                      <span>Public case study</span>
+                      <span>
+                        <FaLink />
                       </span>
                     </SecondaryBtn>
                   )}

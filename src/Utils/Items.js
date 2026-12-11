@@ -91,7 +91,7 @@ const Items = [
       "A centralized training platform designed to make lessons, schedules, videos, and resources easy to navigate across desktop and mobile. The product emphasizes clear information architecture, responsive layouts, and a low-friction student experience.",
     category: "business",
     liveLink: "https://mhktraining.com/",
-    codeLink: "https://github.com/zackaryzbrown/MHKWebsite",
+    caseStudyLink: "https://zbweb.solutions/work/mhk-training",
   },
   {
     id: 3,
@@ -168,7 +168,7 @@ const Items = [
     description:
       "A full-featured personal finance platform built with Next.js and PostgreSQL for logging, categorizing, and analyzing income and expenses. Includes dashboard analytics, merchant mapping, hierarchical budgets, savings goals, recurring bill tracking, an automation rules engine, and SHA-256 deduplication — all behind session-based auth with Argon2id hashing and rate limiting.",
     category: "personal",
-    codeLink: "https://github.com/zackaryzbrown/PersonalFinance",
+    codeLink: "https://github.com/zackaryzbrown/PersoanlAccountant",
   },
   {
     id: 5,
@@ -187,7 +187,7 @@ const Items = [
     description:
       "Play retro style pong game with smooth animations and a live scoreboard",
     category: "game",
-    codeLink: "https://github.com/zackaryzbrown/PersonalFinance",
+    codeLink: "https://github.com/zackaryzbrown/Pong",
   },
   {
     id: 6,

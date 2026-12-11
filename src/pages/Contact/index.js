@@ -7,7 +7,6 @@ import {
   FaLocationArrow,
   FaLinkedin,
   FaGithubSquare,
-  FaTwitterSquare,
   FaInstagramSquare,
 } from "react-icons/fa";
 import { MdEmail, MdSend } from "react-icons/md";
@@ -23,7 +22,6 @@ const SUBMIT_COOLDOWN_MS = 10000;
 const socialIcons = {
   linkedin: FaLinkedin,
   github: FaGithubSquare,
-  x: FaTwitterSquare,
   instagram: FaInstagramSquare,
 };
 

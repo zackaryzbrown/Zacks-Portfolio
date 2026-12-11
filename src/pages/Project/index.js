@@ -200,6 +200,21 @@ const ProjectArchiveCard = ({ item }) => {
               </span>
             </SecondaryBtn>
           )}
+
+          {item.caseStudyLink && (
+            <SecondaryBtn
+              as="a"
+              href={item.caseStudyLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-fit"
+            >
+              <span>Public case study</span>
+              <span>
+                <FaLink />
+              </span>
+            </SecondaryBtn>
+          )}
         </div>
       </div>
     </article>
@@ -429,6 +444,21 @@ const Project = () => {
                     </span>
                   </SecondaryBtn>
                 )}
+
+                {featuredProject.caseStudyLink && (
+                  <SecondaryBtn
+                    as="a"
+                    href={featuredProject.caseStudyLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-fit"
+                  >
+                    <span>Public case study</span>
+                    <span>
+                      <FaLink />
+                    </span>
+                  </SecondaryBtn>
+                )}
               </div>
             </div>
           </article>
@@ -520,6 +550,21 @@ const Project = () => {
                         <span>Code</span>
                         <span>
                           <FaCode />
+                        </span>
+                      </SecondaryBtn>
+                    )}
+
+                    {item.caseStudyLink && (
+                      <SecondaryBtn
+                        as="a"
+                        href={item.caseStudyLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-fit"
+                      >
+                        <span>Public case study</span>
+                        <span>
+                          <FaLink />
                         </span>
                       </SecondaryBtn>
                     )}

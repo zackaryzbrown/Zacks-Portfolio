@@ -1,11 +1,10 @@
 import React from "react";
-import { FaTwitter, FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
+import { FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
 import { SITE_PROFILE, SOCIAL_LINKS } from "../../../Utils/SiteContent";
 
 const socialIcons = {
   linkedin: FaLinkedin,
   github: FaGithub,
-  x: FaTwitter,
   instagram: FaInstagram,
 };
 

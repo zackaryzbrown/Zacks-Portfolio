@@ -1,5 +1,4 @@
-export const RESUME_LINK =
-  "https://drive.google.com/file/d/1kkvc8CpPhsCAmPWMNQBovybQLpii8imD/view?usp=drive_link";
+export const RESUME_LINK = "/resume/Zackary-Brown-Resume.pdf";
 
 export const SITE_PROFILE = {
   name: "Zackary Brown",
@@ -8,14 +7,13 @@ export const SITE_PROFILE = {
   email: "zackaryzbrown@gmail.com",
   emailHref: "mailto:zackaryzbrown@gmail.com",
   phoneDisplay: "+1 505 358 8607",
-  phoneHref: "tel:+1505358607",
+  phoneHref: "tel:+15053588607",
   location: "Denver, Colorado",
   websiteLabel: "zackarybrown.net",
   websiteUrl: "https://zackarybrown.net",
   githubLabel: "zackaryzbrown",
   githubUrl: "https://github.com/zackaryzbrown",
   linkedinUrl: "https://www.linkedin.com/in/zackaryzbrown",
-  xUrl: "https://x.com/bmxbro01",
   heroImage:
     "https://res.cloudinary.com/djnazqqgr/image/upload/v1788235163/IMG_8782_c7a4v2.jpg",
   aboutImage:
@@ -153,12 +151,5 @@ export const SOCIAL_LINKS = [
     href: SITE_PROFILE.githubUrl,
     ariaLabel: `Visit ${SITE_PROFILE.name} on GitHub`,
     footerIconClassName: "text-3xl text-black",
-  },
-  {
-    key: "x",
-    label: "X",
-    href: SITE_PROFILE.xUrl,
-    ariaLabel: `Visit ${SITE_PROFILE.name} on X`,
-    footerIconClassName: "text-3xl text-blue-600",
   },
 ];

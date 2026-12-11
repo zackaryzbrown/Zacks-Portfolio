@@ -48,6 +48,28 @@ test("renders project details from route params", async () => {
   ).toBe(true);
 });
 
+test("labels MHKTraining's public case study separately from its live site", async () => {
+  renderApp(["/project/2"]);
+
+  const caseStudyLinks = await screen.findAllByRole("link", {
+    name: /Public case study/i,
+  });
+
+  expect(
+    caseStudyLinks.some(
+      (link) =>
+        link.getAttribute("href") ===
+        "https://zbweb.solutions/work/mhk-training",
+    ),
+  ).toBe(true);
+  expect(
+    screen.getAllByRole("link", { name: /Visit MHKTraining/i })[0],
+  ).toHaveAttribute("href", "https://mhktraining.com/");
+  expect(
+    screen.queryByRole("link", { name: /View source code for MHKTraining/i }),
+  ).not.toBeInTheDocument();
+});
+
 test("redirects unknown routes to the not found page", async () => {
   renderApp(["/does-not-exist"]);
 
