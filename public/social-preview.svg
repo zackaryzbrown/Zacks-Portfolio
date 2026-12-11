@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1050 40) rotate(140) scale(850 650)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#984a25" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#171716" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#171716"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="62" y="58" width="76" height="76" rx="23" fill="#ff6a1a"/>
+  <text x="100" y="106" fill="#1e140d" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="3">ZB</text>
+  <text x="164" y="104" fill="#ffb07a" font-family="Arial, sans-serif" font-size="21" letter-spacing="4">DENVER, COLORADO</text>
+  <text x="62" y="282" fill="#f3efe8" font-family="Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-3">Zackary Brown</text>
+  <text x="66" y="359" fill="#ffb07a" font-family="Arial, sans-serif" font-size="45">Frontend Engineer</text>
+  <text x="66" y="433" fill="#c8c0b7" font-family="Arial, sans-serif" font-size="27">React · TypeScript · Responsive interfaces</text>
+  <path d="M66 508H1134" stroke="#665044" stroke-width="2"/>
+  <text x="66" y="564" fill="#f3efe8" font-family="Arial, sans-serif" font-size="24">Selected projects, experience, and contact</text>
+  <text x="1134" y="564" fill="#ffb07a" font-family="Arial, sans-serif" font-size="24" text-anchor="end">zackarybrown.net</text>
+</svg>

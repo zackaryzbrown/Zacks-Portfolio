@@ -1,8 +1,10 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import Items from "./src/Utils/Items";
+import { pageMetadataPlugin } from "./scripts/pageMetadataPlugin.mjs";
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), pageMetadataPlugin(Items)],
   esbuild: {
     include: /src\/.*\.js$/,
     exclude: [],

@@ -11,13 +11,14 @@ import {
 import Contact from "./pages/Contact";
 import About from "./pages/About";
 import Resume from "./pages/Resume";
+import PageMetadata from "./components/atoms/PageMetadata";
 const Home = React.lazy(() => import("./pages/Home"));
 const Project = React.lazy(() => import("./pages/Project"));
 
 function App() {
   const appRef = useRef(null);
   const location = useLocation();
-  const isFalse = location.pathname.includes("404");
+  const isFalse = location.pathname.replace(/\/+$/, "") === "/404";
 
   useEffect(() => {
     const app = appRef.current;
