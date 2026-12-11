@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import React, { useState } from "react";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
 import { FaCode, FaLink } from "react-icons/fa";
 import { PrimaryBtn, SecondaryBtn } from "../../../components";
@@ -129,17 +129,12 @@ const getOutcomeStatus = (item) => {
 
 const ProjectDetails = () => {
   const { id } = useParams();
-  const navigate = useNavigate();
-  const item = Items.find((entry) => entry.id === Number.parseInt(id, 10));
-
-  useEffect(() => {
-    if (!item) {
-      navigate("/project", { replace: true });
-    }
-  }, [item, navigate]);
+  const item = /^\d+$/.test(id || "")
+    ? Items.find((entry) => entry.id === Number(id))
+    : undefined;
 
   if (!item) {
-    return null;
+    return <Navigate to="/project" replace />;
   }
 
   const galleryImages = [item.mainImage, ...(item.img || [])].filter(
@@ -148,14 +143,11 @@ const ProjectDetails = () => {
   const [leadImage, ...supportingImages] = galleryImages;
   const focusPoints = getProjectFocusPoints(item, 4);
   const techStack = item.technologies || [];
-  const problemGoal = useMemo(() => getProblemGoal(item), [item]);
-  const roleSummary = useMemo(() => getRoleSummary(item), [item]);
-  const decisionPoints = useMemo(() => getDecisionPoints(item), [item]);
-  const outcomeStatus = useMemo(() => getOutcomeStatus(item), [item]);
-  const buildItems = useMemo(
-    () => (item.features || []).slice(0, 6),
-    [item.features],
-  );
+  const problemGoal = getProblemGoal(item);
+  const roleSummary = getRoleSummary(item);
+  const decisionPoints = getDecisionPoints(item);
+  const outcomeStatus = getOutcomeStatus(item);
+  const buildItems = (item.features || []).slice(0, 6);
 
   return (
     <div className="project-detail-page pt-16">

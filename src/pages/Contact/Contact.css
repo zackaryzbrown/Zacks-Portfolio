@@ -12,6 +12,10 @@
     position: relative;
 }
 
+.contact-section--page {
+    padding-top: calc(var(--header-height) + 2rem);
+}
+
 .contact-intro {
     margin-top: 0;
 }

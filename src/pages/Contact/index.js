@@ -120,7 +120,7 @@ const Contact = () => {
 
   return (
     <section
-      className="parent py-16 md:py-20 mt-2 contact-section"
+      className={`parent py-16 md:py-20 mt-2 contact-section${isHomePage ? "" : " contact-section--page"}`}
       aria-labelledby="contact-heading"
     >
       <div className="max-w-5xl mx-auto">

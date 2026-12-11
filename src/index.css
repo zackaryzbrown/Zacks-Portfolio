@@ -4,6 +4,7 @@
 
 :root {
   color-scheme: dark;
+  --header-height: 77px;
   --bg: #171716;
   --bg-strong: #131210;
   --surface: #23211f;
@@ -38,6 +39,32 @@
 html {
   scroll-behavior: smooth;
   background-color: var(--bg);
+}
+
+.skip-link {
+  background: var(--accent);
+  border-radius: 8px;
+  color: var(--accent-ink);
+  font-weight: 700;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  position: fixed;
+  top: 0.75rem;
+  transform: translateY(-200%);
+  z-index: 100;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+#main-content,
+main h1 {
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+}
+
+@media (max-width: 600px) {
+  :root { --header-height: 69px; }
 }
 
 body {

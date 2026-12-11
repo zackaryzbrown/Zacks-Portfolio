@@ -64,9 +64,13 @@ function App() {
 
   return (
     <div ref={appRef} className="site-app flex flex-col min-h-screen">
+      <PageMetadata />
       <ScrollToTop />
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       {isFalse || <Navbar />}
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <Suspense fallback={<Loader />}>
           <Routes>
             <Route path="/" element={<Home />} />

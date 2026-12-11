@@ -19,136 +19,44 @@ const showcaseProjects = HERO_SHOWCASE_PROJECT_IDS.map((id) =>
 ).filter(Boolean);
 
 const ROTATION_INTERVAL = 6000;
-const ROTATION_RESUME_DELAY = 1400;
-
 const Banner = () => {
   const heroRef = useRef(null);
   const frameRef = useRef(null);
-  const rotationIntervalRef = useRef(null);
-  const resumeTimeoutRef = useRef(null);
-  const shouldReduceMotionRef = useRef(false);
   const [activeIndex, setActiveIndex] = useState(0);
-
-  const advanceProject = () => {
-    if (document.activeElement?.closest(".hero-visual__stage")) {
-      return;
-    }
-
-    setActiveIndex(
-      (currentIndex) => (currentIndex + 1) % showcaseProjects.length,
-    );
-  };
-
-  useEffect(() => {
-    showcaseProjects.forEach((project) => {
-      const image = new Image();
-      image.src = optimizeCloudinaryImage(
-        project.mainImage,
-        "f_auto,q_auto,w_1200,c_limit",
-      );
-    });
-  }, []);
+  const [isPaused, setIsPaused] = useState(
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+  );
+  const [isHovered, setIsHovered] = useState(false);
+  const [hasFocus, setHasFocus] = useState(false);
+  const [isVisible, setIsVisible] = useState(() => !document.hidden);
+  const isRotating = !isPaused && !isHovered && !hasFocus && isVisible;
 
   useEffect(() => {
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-    shouldReduceMotionRef.current = motionQuery.matches;
-
-    const clearRotation = () => {
-      if (rotationIntervalRef.current) {
-        clearInterval(rotationIntervalRef.current);
-        rotationIntervalRef.current = null;
-      }
-
-      if (resumeTimeoutRef.current) {
-        clearTimeout(resumeTimeoutRef.current);
-        resumeTimeoutRef.current = null;
-      }
-    };
-
-    const startRotation = () => {
-      if (shouldReduceMotionRef.current || document.hidden) {
-        return;
-      }
-
-      if (rotationIntervalRef.current) {
-        clearInterval(rotationIntervalRef.current);
-      }
-
-      rotationIntervalRef.current = setInterval(
-        advanceProject,
-        ROTATION_INTERVAL,
-      );
-    };
-
     const handleMotionChange = (event) => {
-      shouldReduceMotionRef.current = event.matches;
-      clearRotation();
-
-      if (!event.matches) {
-        startRotation();
-      }
+      if (event.matches) setIsPaused(true);
     };
-
-    const handleVisibilityChange = () => {
-      clearRotation();
-
-      if (!document.hidden) {
-        startRotation();
-      }
-    };
-
-    if (motionQuery.addEventListener) {
-      motionQuery.addEventListener("change", handleMotionChange);
-    } else {
-      motionQuery.addListener(handleMotionChange);
-    }
-
+    const handleVisibilityChange = () => setIsVisible(!document.hidden);
+    motionQuery.addEventListener("change", handleMotionChange);
     document.addEventListener("visibilitychange", handleVisibilityChange);
-    startRotation();
-
     return () => {
-      clearRotation();
+      motionQuery.removeEventListener("change", handleMotionChange);
       document.removeEventListener("visibilitychange", handleVisibilityChange);
-
-      if (motionQuery.removeEventListener) {
-        motionQuery.removeEventListener("change", handleMotionChange);
-      } else {
-        motionQuery.removeListener(handleMotionChange);
-      }
+      if (frameRef.current) cancelAnimationFrame(frameRef.current);
     };
   }, []);
 
-  const pauseRotation = () => {
-    if (rotationIntervalRef.current) {
-      clearInterval(rotationIntervalRef.current);
-      rotationIntervalRef.current = null;
-    }
+  useEffect(() => {
+    if (!isRotating || showcaseProjects.length < 2) return undefined;
+    const interval = setInterval(() => {
+      setActiveIndex((index) => (index + 1) % showcaseProjects.length);
+    }, ROTATION_INTERVAL);
+    return () => clearInterval(interval);
+  }, [isRotating]);
 
-    if (resumeTimeoutRef.current) {
-      clearTimeout(resumeTimeoutRef.current);
-      resumeTimeoutRef.current = null;
-    }
-  };
-
-  const resumeRotation = () => {
-    if (shouldReduceMotionRef.current || document.hidden) {
-      return;
-    }
-
-    if (resumeTimeoutRef.current) {
-      clearTimeout(resumeTimeoutRef.current);
-    }
-
-    resumeTimeoutRef.current = setTimeout(() => {
-      if (rotationIntervalRef.current) {
-        clearInterval(rotationIntervalRef.current);
-      }
-
-      rotationIntervalRef.current = setInterval(
-        advanceProject,
-        ROTATION_INTERVAL,
-      );
-    }, ROTATION_RESUME_DELAY);
+  const selectProject = (index) => {
+    setIsPaused(true);
+    setActiveIndex(index);
   };
 
   const handleHeroPointerMove = (event) => {
@@ -243,6 +151,7 @@ const Banner = () => {
                 style={{ "--word-index": index }}
               >
                 {word}
+                {index < HERO_CONTENT.headline.split(" ").length - 1 ? " " : ""}
               </span>
             ))}
           </h1>
@@ -272,17 +181,23 @@ const Banner = () => {
           </div>
         </div>
 
-        <div className="hero-visual">
+        <div
+          className="hero-visual"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Featured project previews"
+          onPointerEnter={() => setIsHovered(true)}
+          onPointerLeave={() => setIsHovered(false)}
+          onFocusCapture={() => setHasFocus(true)}
+          onBlurCapture={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget))
+              setHasFocus(false);
+          }}
+        >
           <div className="hero-visual__glow"></div>
           <div className="hero-visual__grid" aria-hidden="true"></div>
 
-          <div
-            className="hero-visual__stage"
-            onPointerEnter={pauseRotation}
-            onPointerLeave={resumeRotation}
-            onFocus={pauseRotation}
-            onBlur={resumeRotation}
-          >
+          <div className="hero-visual__stage" id="hero-project-previews">
             {showcaseProjects.map((project, projectIndex) => {
               const offset =
                 (projectIndex - activeIndex + showcaseProjects.length) %
@@ -295,8 +210,6 @@ const Banner = () => {
                   ? {
                       to: `/project/${project.id}`,
                       "aria-label": `View ${project.title} case study`,
-                      onFocus: pauseRotation,
-                      onBlur: resumeRotation,
                     }
                   : { "aria-hidden": true };
 
@@ -339,6 +252,47 @@ const Banner = () => {
               );
             })}
           </div>
+          <div className="hero-preview-controls">
+            <button
+              type="button"
+              className="hero-preview-toggle"
+              onClick={() => setIsPaused((paused) => !paused)}
+              aria-label={
+                isPaused
+                  ? "Play automatic project previews"
+                  : "Pause automatic project previews"
+              }
+              aria-controls="hero-project-previews"
+            >
+              {isPaused ? "Play previews" : "Pause previews"}
+            </button>
+            <div
+              className="hero-preview-selectors"
+              role="group"
+              aria-label="Choose a project preview"
+            >
+              {showcaseProjects.map((project, index) => (
+                <button
+                  key={project.id}
+                  type="button"
+                  onClick={() => selectProject(index)}
+                  aria-label={`Show ${project.title} preview`}
+                  aria-pressed={index === activeIndex}
+                  aria-controls="hero-project-previews"
+                >
+                  {index + 1}
+                </button>
+              ))}
+            </div>
+          </div>
+          <p
+            className="sr-only"
+            aria-live={isRotating ? "off" : "polite"}
+            aria-atomic="true"
+          >
+            Preview {activeIndex + 1} of {showcaseProjects.length}:{" "}
+            {showcaseProjects[activeIndex]?.title}
+          </p>
         </div>
       </div>
 
