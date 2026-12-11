@@ -33,38 +33,3 @@ vi.mock("react-lottie", () => {
     },
   };
 });
-
-vi.mock("react-slick", () => {
-  return {
-    default: function MockSlider({ children }) {
-      return React.createElement(
-        "div",
-        { "data-testid": "mock-slider" },
-        children
-      );
-    },
-  };
-});
-
-vi.mock("react-modern-drawer", () => {
-  return {
-    default: function MockDrawer({ open, children }) {
-      if (!open) {
-        return null;
-      }
-
-      return React.createElement(
-        "div",
-        { "data-testid": "mock-drawer" },
-        children
-      );
-    },
-  };
-});
-
-vi.mock("react-lazy-load-image-component", () => {
-  return {
-    LazyLoadImage: ({ placeholderSrc, ...props }) =>
-      React.createElement("img", props),
-  };
-});
