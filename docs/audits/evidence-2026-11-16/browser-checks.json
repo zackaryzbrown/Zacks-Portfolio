@@ -1,0 +1,1031 @@
+{
+  "reportDate": "2026-11-16",
+  "source": "Live unauthenticated portfolio review and local source/build checks",
+  "applicationCodeChanged": false,
+  "layouts": [
+    {
+      "path": "/",
+      "status": 200,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "height": 10784,
+          "overflow": [
+            {
+              "text": "mhktraining.com\n\nMHKTraining\n\nSELECTED CASE STUDY",
+              "left": -5,
+              "right": 304
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 10237,
+          "overflow": [
+            {
+              "text": "mhktraining.com\n\nMHKTraining\n\nSELECTED CASE STUDY",
+              "left": -1,
+              "right": 374
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 9741,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 8766,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 6166,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 5964,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/about",
+      "status": 404,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "height": 4436,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 3809,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 3085,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 3020,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 2194,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 2225,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/project",
+      "status": 404,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "height": 16581,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 16218,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 18046,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 18609,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 9179,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 9266,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/resume",
+      "status": 404,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 310,
+          "height": 9542,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 8283,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 6292,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 5323,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 4188,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 4198,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/contact",
+      "status": 404,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "height": 2210,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 2139,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 1844,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 1202,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 1207,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 1212,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/project/2",
+      "status": 404,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "height": 6678,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 6320,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 7036,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 7930,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 4239,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 4254,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/project/14",
+      "status": 404,
+      "layouts": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "height": 7924,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 375,
+          "height": 7408,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 753,
+          "height": 7855,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "height": 8929,
+          "overflow": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1265,
+          "height": 4934,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "height": 4950,
+          "overflow": []
+        }
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "path": "/",
+      "width": 1440,
+      "axe": {
+        "passes": 41,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 4
+          },
+          {
+            "id": "color-contrast",
+            "count": 174
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "axe": {
+        "passes": 40,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 4
+          },
+          {
+            "id": "color-contrast",
+            "count": 159
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/about",
+      "width": 1440,
+      "axe": {
+        "passes": 33,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 65
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/about",
+      "width": 390,
+      "axe": {
+        "passes": 34,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 1
+          },
+          {
+            "id": "color-contrast",
+            "count": 57
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/project",
+      "width": 1440,
+      "axe": {
+        "passes": 38,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 261
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/project",
+      "width": 390,
+      "axe": {
+        "passes": 38,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 1
+          },
+          {
+            "id": "color-contrast",
+            "count": 253
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/resume",
+      "width": 1440,
+      "axe": {
+        "passes": 34,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 9
+          },
+          {
+            "id": "color-contrast",
+            "count": 163
+          }
+        ],
+        "violations": [
+          {
+            "id": "landmark-complementary-is-top-level",
+            "impact": "moderate",
+            "count": 2,
+            "examples": [
+              {
+                "target": [
+                  ".resume-brief-card"
+                ],
+                "html": "<aside class=\"resume-brief-card\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              },
+              {
+                "target": [
+                  ".resume-sidebar"
+                ],
+                "html": "<aside class=\"resume-sidebar\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "/resume",
+      "width": 390,
+      "axe": {
+        "passes": 35,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 10
+          },
+          {
+            "id": "color-contrast",
+            "count": 155
+          }
+        ],
+        "violations": [
+          {
+            "id": "landmark-complementary-is-top-level",
+            "impact": "moderate",
+            "count": 2,
+            "examples": [
+              {
+                "target": [
+                  ".resume-brief-card"
+                ],
+                "html": "<aside class=\"resume-brief-card\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              },
+              {
+                "target": [
+                  ".resume-sidebar"
+                ],
+                "html": "<aside class=\"resume-sidebar\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "/contact",
+      "width": 1440,
+      "axe": {
+        "passes": 38,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 43
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/contact",
+      "width": 390,
+      "axe": {
+        "passes": 36,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 1
+          },
+          {
+            "id": "color-contrast",
+            "count": 35
+          }
+        ],
+        "violations": []
+      }
+    },
+    {
+      "path": "/project/2",
+      "width": 1440,
+      "axe": {
+        "passes": 39,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 98
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ],
+        "violations": [
+          {
+            "id": "landmark-complementary-is-top-level",
+            "impact": "moderate",
+            "count": 1,
+            "examples": [
+              {
+                "target": [
+                  ".project-detail-overview"
+                ],
+                "html": "<aside class=\"project-detail-overview\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "/project/2",
+      "width": 390,
+      "axe": {
+        "passes": 40,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 1
+          },
+          {
+            "id": "color-contrast",
+            "count": 90
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ],
+        "violations": [
+          {
+            "id": "landmark-complementary-is-top-level",
+            "impact": "moderate",
+            "count": 1,
+            "examples": [
+              {
+                "target": [
+                  ".project-detail-overview"
+                ],
+                "html": "<aside class=\"project-detail-overview\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "/project/14",
+      "width": 1440,
+      "axe": {
+        "passes": 39,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 105
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ],
+        "violations": [
+          {
+            "id": "landmark-complementary-is-top-level",
+            "impact": "moderate",
+            "count": 1,
+            "examples": [
+              {
+                "target": [
+                  ".project-detail-overview"
+                ],
+                "html": "<aside class=\"project-detail-overview\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "/project/14",
+      "width": 390,
+      "axe": {
+        "passes": 40,
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "count": 1
+          },
+          {
+            "id": "color-contrast",
+            "count": 97
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ],
+        "violations": [
+          {
+            "id": "landmark-complementary-is-top-level",
+            "impact": "moderate",
+            "count": 1,
+            "examples": [
+              {
+                "target": [
+                  ".project-detail-overview"
+                ],
+                "html": "<aside class=\"project-detail-overview\">",
+                "failure": "Fix any of the following:\n  The null landmark is contained in another landmark."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "mobileMenuAndInterceptedForm": {
+    "focus": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "label": "Open navigation menu",
+        "inDrawer": false
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "label": "Close navigation menu",
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "Home",
+        "label": null,
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "About",
+        "label": null,
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "Projects",
+        "label": null,
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "Resume",
+        "label": null,
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "Contact",
+        "label": null,
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "View resume",
+        "label": "Open resume in a new tab",
+        "inDrawer": true
+      },
+      {
+        "tag": "A",
+        "text": "Email",
+        "label": null,
+        "inDrawer": false
+      },
+      {
+        "tag": "A",
+        "text": "LinkedIn",
+        "label": null,
+        "inDrawer": false
+      },
+      {
+        "tag": "A",
+        "text": "Call",
+        "label": null,
+        "inDrawer": false
+      }
+    ],
+    "afterEscape": "true",
+    "roles": {
+      "dialog": "navigation",
+      "ariaModal": null,
+      "bodyOverflow": "hidden auto"
+    },
+    "formStatus": "Something went wrong while sending your message. Please email me directly at zackaryzbrown@gmail.com.",
+    "intercepted": [
+      {
+        "method": "POST",
+        "hasKey": true,
+        "fields": [
+          "access_key",
+          "name",
+          "email",
+          "subject",
+          "message",
+          "from_name"
+        ]
+      }
+    ],
+    "header": {
+      "bottom": 0,
+      "kicker": -654,
+      "heading": -618.171875
+    }
+  },
+  "filtersAndHomeSectionPositions": {
+    "before": 11,
+    "filters": [
+      {
+        "name": "Product builds",
+        "pressed": "true",
+        "cards": 2,
+        "titles": [
+          "Keepsake Deck",
+          "My Personal Accountant"
+        ]
+      },
+      {
+        "name": "Interactive builds",
+        "pressed": "true",
+        "cards": 3,
+        "titles": [
+          "Roulette Risk Lab",
+          "Blackjack First-Decision Coach",
+          "Pong"
+        ]
+      },
+      {
+        "name": "Client work",
+        "pressed": "true",
+        "cards": 6,
+        "titles": [
+          "GreenScape Pro",
+          "Mobile Auto Detailing",
+          "Floor Hosting",
+          "Trailhead Cycles",
+          "North Peak Dental",
+          "Mobile Detailing"
+        ]
+      },
+      {
+        "name": "All builds",
+        "pressed": "true",
+        "cards": 11,
+        "titles": [
+          "GreenScape Pro",
+          "Mobile Auto Detailing",
+          "Floor Hosting",
+          "Trailhead Cycles",
+          "North Peak Dental",
+          "Mobile Detailing",
+          "Keepsake Deck",
+          "My Personal Accountant",
+          "Roulette Risk Lab",
+          "Blackjack First-Decision Coach",
+          "Pong"
+        ]
+      }
+    ],
+    "hero": {
+      "mobileSections": [
+        {
+          "text": "Clean\nfrontend\ninterfaces\nthat\nship\nfast.",
+          "top": 186
+        },
+        {
+          "text": "Production Client Work",
+          "top": 1225
+        },
+        {
+          "text": "React + TypeScript",
+          "top": 1366
+        },
+        {
+          "text": "Performance & Accessibility",
+          "top": 1507
+        },
+        {
+          "text": "Build → Test → Deploy",
+          "top": 1648
+        },
+        {
+          "text": "What I bring",
+          "top": 1872
+        },
+        {
+          "text": "Featured Projects",
+          "top": 2842
+        },
+        {
+          "text": "How I build",
+          "top": 6154
+        },
+        {
+          "text": "What collaborators say",
+          "top": 7204
+        },
+        {
+          "text": "Contact Me",
+          "top": 8198
+        },
+        {
+          "text": "Frontend Engineer",
+          "top": 9949
+        }
+      ],
+      "hasSkipLink": false,
+      "headlineText": "Cleanfrontendinterfacesthatshipfast."
+    },
+    "motion": {
+      "headlineOpacity": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      "ambientDisplay": "none"
+    }
+  },
+  "projectRouteRendering": {
+    "detail": [
+      {
+        "id": 1,
+        "title": "JustMalikBeats",
+        "images": 6
+      },
+      {
+        "id": 2,
+        "title": "MHKTraining",
+        "images": 7
+      },
+      {
+        "id": 3,
+        "title": "The Futons",
+        "images": 7
+      },
+      {
+        "id": 4,
+        "title": "My Personal Accountant",
+        "images": 6
+      },
+      {
+        "id": 5,
+        "title": "Pong",
+        "images": 1
+      },
+      {
+        "id": 6,
+        "title": "Keepsake Deck",
+        "images": 5
+      },
+      {
+        "id": 7,
+        "title": "Blackjack First-Decision Coach",
+        "images": 1
+      },
+      {
+        "id": 8,
+        "title": "Roulette Risk Lab",
+        "images": 1
+      },
+      {
+        "id": 9,
+        "title": "Mobile Detailing",
+        "images": 8
+      },
+      {
+        "id": 10,
+        "title": "North Peak Dental",
+        "images": 17
+      },
+      {
+        "id": 11,
+        "title": "Trailhead Cycles",
+        "images": 10
+      },
+      {
+        "id": 12,
+        "title": "Floor Hosting",
+        "images": 9
+      },
+      {
+        "id": 13,
+        "title": "Mobile Auto Detailing",
+        "images": 7
+      },
+      {
+        "id": 14,
+        "title": "Cute Pet Showdown",
+        "images": 8
+      },
+      {
+        "id": 15,
+        "title": "GreenScape Pro",
+        "images": 16
+      }
+    ],
+    "errors": [],
+    "header": {
+      "bottom": 69,
+      "kicker": 64,
+      "heading": 99.828125
+    },
+    "invalid": {
+      "url": "https://zackarybrown.net/project/not-a-project",
+      "errors": [],
+      "body": ""
+    }
+  },
+  "edgeCaseAndReducedMotion": [
+    {
+      "invalidLater": {
+        "url": "https://zackarybrown.net/project/not-a-project",
+        "body": ""
+      }
+    },
+    {
+      "reduced": {
+        "allWordsVisible": true,
+        "ambientDisplay": "none"
+      },
+      "invalid": {
+        "url": "https://zackarybrown.net/project/not-a-project",
+        "body": "",
+        "console": [
+          "Failed to load resource: the server responded with a status of 404 ()"
+        ]
+      }
+    },
+    {
+      "perf": {
+        "navigation": [
+          {
+            "domContentLoaded": 66,
+            "load": 67,
+            "transfer": 300
+          }
+        ],
+        "paint": [
+          {
+            "name": "first-paint",
+            "time": 152
+          },
+          {
+            "name": "first-contentful-paint",
+            "time": 152
+          }
+        ],
+        "resourceCount": 20
+      }
+    }
+  ],
+  "correctFinanceRepository": {
+    "url": "https://github.com/zackaryzbrown/PersoanlAccountant",
+    "status": 200,
+    "verified": "Public TypeScript source; package dependencies include Next.js, React, Prisma, PostgreSQL client through Prisma, Argon2, ECharts and Zod. Portfolio currently links older PersonalFinance Python repository."
+  },
+  "latestClientDestination": {
+    "url": "https://achildsperspective.com/",
+    "title": "Coming Soon",
+    "robots": "noindex",
+    "observed": "Squarespace Coming Soon parking page"
+  },
+  "limitations": [
+    "Actual résumé PDF contents unavailable behind Google sign-in.",
+    "Contact API request intercepted and mocked; no message sent and delivery not verified.",
+    "Automated contrast checks were incomplete due layered/gradient backgrounds.",
+    "No production accounts created, payments attempted or privileged project flows tested.",
+    "npm advisory inventory is not exploitability validation.",
+    "Browser performance readings came from a cached remote browser, not a mobile field-performance benchmark."
+  ]
+}

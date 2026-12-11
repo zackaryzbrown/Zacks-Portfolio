@@ -38,6 +38,24 @@ To run the test suite:
 $ npm test
 ```
 
+Use Node.js 20.19+, 22.12+, or a supported newer LTS release. To run the
+browser regression tests (navigation focus, mobile menu, carousel, layout, and
+sharing metadata):
+
+```bash
+npx playwright install chromium
+npm run test:e2e
+```
+
+If Chrome is already installed, `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e`
+uses it instead. Browser tests run against a local production preview and do
+not submit contact messages.
+
+Production builds include HTML metadata for each public route, project-specific
+social previews, a shared 1200 × 630 preview image, and `sitemap.xml`. This lets
+link-preview crawlers read page details without running JavaScript. React also
+updates metadata during client-side navigation.
+
 ## Key Features
 
 - Home
